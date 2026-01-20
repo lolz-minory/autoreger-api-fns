@@ -1,0 +1,11 @@
+{
+    "use_proxy": true,
+    "proxies": [
+        "http://nrVHYU:Qd2trd@46.161.45.30:9641"
+    ],
+    "num_accounts": 7,
+    "captcha_api_key": "123",
+    "semaphore": 7,
+    "max_retries_reg_email": 10,
+    "delay_reg_email": 3
+}

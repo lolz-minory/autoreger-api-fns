@@ -1,0 +1,15 @@
+[project]
+name = "fns-reger"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "2captcha-python>=2.0.2",
+    "camoufox[geoip]>=0.4.11",
+    "colorama>=0.4.6",
+    "coloredlogs>=15.0.1",
+    "faker>=38.2.0",
+    "isort>=7.0.0",
+    "ruff>=0.14.10",
+]
